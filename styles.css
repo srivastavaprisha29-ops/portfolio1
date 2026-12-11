@@ -122,3 +122,23 @@ footer { border-top: 1px solid var(--rule); background: var(--panel); }
 @media (prefers-reduced-motion: reduce) {
   .hero-art::after, .visual::before { animation: none; }
 }
+
+.work-index nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 3rem; margin-top: 2rem; }
+.work-index a {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1rem .35rem;
+  border-top: 1px solid var(--rule);
+  font-size: 1.15rem;
+  color: var(--white);
+}
+.work-index small { display: block; font-size: .88rem; color: var(--muted); }
+.work-index a:is(:hover,:focus-visible) { background: var(--panel); text-decoration: none; border-color: var(--white); }
+.links .return { margin-left: auto; font: 400 .82rem/1.6 var(--mono); color: var(--muted); }
+@media (max-width: 48rem) {
+  .work-index nav { grid-template-columns: 1fr; }
+  .links .return { margin-left: 0; }
+  h3 { overflow-wrap: anywhere; }
+}
