@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=index2">
-  <script src="motion.js?v=projects" defer></script>
+  <script src="motion.js?v=scenes8" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -140,6 +140,10 @@
         <h3 id="networktrain-title">NetworkTrain</h3>
         <p class="intro">Follow a packet through the OSI layers and inspect what changes at each stage.</p>
       </header>
+      <figure class="visual wrap" data-scene="networktrain">
+        <canvas aria-hidden="true"></canvas>
+        <figcaption><strong>Packet journey</strong><span>Sender stack → link frame → receiver stack</span></figcaption>
+      </figure>
       <dl class="technical wrap">
         <div><dt>Packet walkthrough</dt><dd>Trace a website request from DHCP and DNS through TCP and HTTP. Inspect protocol fields as the exchange progresses.</dd></div>
         <div><dt>Interactive labs</dt><dd>Build a topology, compare transport protocols, and explore routing, TCP congestion, and network diagnostics.</dd></div>
@@ -154,6 +158,10 @@
         <h3 id="robomaze-title">RoboMaze</h3>
         <p class="intro">A browser arcade that turns hand movements into maze navigation, choreography, and physics-driven play.</p>
       </header>
+      <figure class="visual wrap" data-scene="robomaze">
+        <canvas aria-hidden="true"></canvas>
+        <figcaption><strong>Gesture navigation</strong><span>Hand landmarks → direction input → maze route</span></figcaption>
+      </figure>
       <dl class="technical wrap">
         <div><dt>Hand tracking</dt><dd>MediaPipe estimates hand landmarks in the browser. The maze maps movement relative to a neutral hand position to grid steps.</dd></div>
         <div><dt>Game mechanics</dt><dd>Seeded layouts make each maze reproducible. In Robo Punch, a finger flick sets the robot’s launch direction and speed.</dd></div>
@@ -167,6 +175,10 @@
         <h3 id="frenchferal-title">FrenchFeral</h3>
         <p class="intro">A French practice app where learners can start a lesson as a guest and keep their progress when they create an account.</p>
       </header>
+      <figure class="visual wrap" data-scene="frenchferal">
+        <canvas aria-hidden="true"></canvas>
+        <figcaption><strong>Example lesson</strong><span>Vocabulary → conjugation practice → saved progress</span></figcaption>
+      </figure>
       <dl class="technical wrap">
         <div><dt>Practice</dt><dd>Move between lessons and grammar explanations, then review completed work on the learner dashboard.</dd></div>
         <div><dt>Guest progress</dt><dd>The browser stores guest progress locally, so learners can return on the same device without signing in.</dd></div>
