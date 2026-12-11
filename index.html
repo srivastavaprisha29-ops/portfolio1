@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=drift">
+  <link rel="stylesheet" href="styles.css?v=index2">
   <script src="motion.js?v=projects" defer></script>
 </head>
 <body id="top">
@@ -26,7 +26,7 @@
       <div class="hero-content">
         <p class="label">ENGINEERING PORTFOLIO / BENGALURU</p>
         <h1 id="name" aria-label="Prisha Srivastava"><span class="typed" aria-hidden="true"><span>Prisha</span><span>Srivastava</span></span></h1>
-        <p class="intro">I study computer science and build experiments for efficient ML inference, interactive networking labs, and security tools.</p>
+        <p class="intro">I’m a computer science student in Bengaluru. I benchmark ML models, build interactive network labs, and explore how people secure their accounts.</p>
         <div class="links"><a href="#work">Explore my work <span aria-hidden="true">↓</span></a><a href="https://github.com/srivastavaprisha29-ops">GitHub <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
@@ -35,13 +35,14 @@
       <div class="work-index wrap">
         <h2 id="work-title">Selected work</h2>
         <nav aria-label="Projects">
-          <a href="#adaptive">Adaptive Systems</a>
-          <a href="#apex">APEX</a>
-          <a href="#subnet">Subnet Studio</a>
-          <a href="#bridge">OsdagBridge Testing</a>
-          <a href="#cyber">CyberTwin</a>
-          <a href="#networktrain">NetworkTrain</a>
-          <a href="#robomaze">RoboMaze</a>
+          <a href="#adaptive"><span class="label">01</span><span>Adaptive Systems<small>CPU inference benchmarks</small></span><span aria-hidden="true">↓</span></a>
+          <a href="#apex"><span class="label">02</span><span>APEX<small>Gesture-controlled F1 explorer</small></span><span aria-hidden="true">↓</span></a>
+          <a href="#subnet"><span class="label">03</span><span>Subnet Studio<small>IPv4 planning and practice</small></span><span aria-hidden="true">↓</span></a>
+          <a href="#bridge"><span class="label">04</span><span>OsdagBridge Testing<small>Structural analysis testing</small></span><span aria-hidden="true">↓</span></a>
+          <a href="#cyber"><span class="label">05</span><span>CyberTwin<small>Account security and media forensics</small></span><span aria-hidden="true">↓</span></a>
+          <a href="#networktrain"><span class="label">06</span><span>NetworkTrain<small>Packet and protocol simulations</small></span><span aria-hidden="true">↓</span></a>
+          <a href="#robomaze"><span class="label">07</span><span>RoboMaze<small>Hand-tracking arcade</small></span><span aria-hidden="true">↓</span></a>
+          <a href="#frenchferal"><span class="label">08</span><span>FrenchFeral<small>French lessons and learner progress</small></span><span aria-hidden="true">↓</span></a>
         </nav>
       </div>
     <article class="project" id="adaptive" aria-labelledby="adaptive-title">
@@ -59,7 +60,7 @@
         <div><dt>Compact encoder pilot</dt><dd>At one tested load, MobileNetV3-Small recorded 80.04% lower paired p95 latency than the selected fixed reference. Held-out accuracy was 83.65% versus 82.50% for the matched ResNet-18 reference.</dd></div>
         <div><dt>Validation status</dt><dd>The compact encoder awaits confirmation across multiple loads. The queue-aware controller did not meet its joint latency and accuracy criteria in the frozen load sweep.</dd></div>
       </dl>
-      <div class="links wrap"><a href="https://github.com/srivastavaprisha29-ops/Adaptive-Systems">Source code <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/Adaptive-Systems/blob/main/docs/research/width-precision-grid.md">Benchmark results <span aria-hidden="true">↗</span></a></div>
+      <div class="links wrap"><a href="https://github.com/srivastavaprisha29-ops/Adaptive-Systems">Source code <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/Adaptive-Systems/blob/main/docs/research/width-precision-grid.md">Benchmark results <span aria-hidden="true">↗</span></a><a class="return" href="#work">All projects ↑</a></div>
     </article>
 
     <article class="project" id="apex" aria-labelledby="apex-title">
@@ -73,11 +74,11 @@
         <figcaption><strong>Gesture-controlled assembly</strong><span>Webcam → MediaPipe landmarks → gesture rules → Three.js assembly</span></figcaption>
       </figure>
       <dl class="technical wrap">
-        <div><dt>Interaction</dt><dd>Pinches move the model, two open hands scale it, and a two-pinch pull separates the assembly. Gesture changes and hand loss reset the interaction anchors.</dd></div>
+        <div><dt>Interaction</dt><dd>The prototype maps a pinch to movement, two open hands to scaling, and a two-pinch pull to assembly separation. Gesture changes and hand loss reset the interaction anchors.</dd></div>
         <div><dt>ML pipeline</dt><dd>The recorder exports labeled 32-frame landmark sequences. The PyTorch pipeline compares a mean-pooling MLP, a two-layer LSTM, and a temporal Transformer using participant-isolated splits.</dd></div>
         <div><dt>Viewer and model status</dt><dd>The viewer includes a car profile archive and an educational 3D assembly. Live controls use gesture rules. The trainable model still needs a recorded dataset and held-out validation.</dd></div>
       </dl>
-      <div class="links wrap"><a href="https://srivastavaprisha29-ops.github.io/APEX/">Open car explorer <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/APEX">Source code <span aria-hidden="true">↗</span></a></div>
+      <div class="links wrap"><a href="https://srivastavaprisha29-ops.github.io/APEX/">Open car explorer <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/APEX">Source code <span aria-hidden="true">↗</span></a><a class="return" href="#work">All projects ↑</a></div>
     </article>
 
     <article class="project" id="subnet" aria-labelledby="subnet-title">
@@ -92,10 +93,10 @@
       </figure>
       <dl class="technical wrap">
         <div><dt>Address engine</dt><dd>Calculates masks, network and broadcast addresses, usable host ranges, and capacity for conventional /0–/30 subnets. VLSM exercises allocate the largest requirements first.</dd></div>
-        <div><dt>Practice interface</dt><dd>A 32-bit explorer shows the network and host boundary. The lab also includes longest-prefix routing, packet delivery, and timed practice with progress saved in the browser.</dd></div>
-        <div><dt>Verification</dt><dd>The repository checks 1,000 addresses against an independent BigInt implementation and validates 600 generated question sets, including VLSM capacity and overlap.</dd></div>
+        <div><dt>Topology planner</dt><dd>Plan up to 64 LANs around a central router. The planner reserves gateway addresses, checks client IPs, and exports allocations as JSON or CSV.</dd></div>
+        <div><dt>Verification</dt><dd>The repository checks 1,000 addresses against an independent BigInt implementation and validates 600 generated question sets, plus 2,256 topology cases using Python.</dd></div>
       </dl>
-      <div class="links wrap"><a href="https://srivastavaprisha29-ops.github.io/Subnet-Studio/">Open practice lab <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/Subnet-Studio">Source code <span aria-hidden="true">↗</span></a></div>
+      <div class="links wrap"><a href="https://srivastavaprisha29-ops.github.io/Subnet-Studio/">Open practice lab <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/Subnet-Studio">Source code <span aria-hidden="true">↗</span></a><a class="return" href="#work">All projects ↑</a></div>
     </article>
 
     <article class="project" id="bridge" aria-labelledby="bridge-title">
@@ -113,7 +114,7 @@
         <div><dt>Baseline finding</dt><dd>The completed spawn-worker run produced 50 load cases, 126 nodes, and 225 elements. The handoff reported an 8.4 m deck width while the analysis logged 8.5 m.</dd></div>
         <div><dt>Root cause and coverage</dt><dd>The analysis DTO used a 0.50 m default barrier while the layout used 0.45 m for each of two barriers. The repository also records span limits and design-variation checks.</dd></div>
       </dl>
-      <div class="links wrap"><a href="https://github.com/srivastavaprisha29-ops/OsdagBridge-Testing/blob/main/evidence/baseline/README.md">Baseline evidence <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/OsdagBridge-Testing">Test repository <span aria-hidden="true">↗</span></a></div>
+      <div class="links wrap"><a href="https://github.com/srivastavaprisha29-ops/OsdagBridge-Testing/blob/main/evidence/baseline/README.md">Baseline evidence <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/OsdagBridge-Testing">Test repository <span aria-hidden="true">↗</span></a><a class="return" href="#work">All projects ↑</a></div>
     </article>
 
     <article class="project" id="cyber" aria-labelledby="cyber-title">
@@ -131,7 +132,7 @@
         <div><dt>Media verification</dt><dd>The browser lab compares files by SHA-256 and visualizes how JPEG compression changes a synthetic image.</dd></div>
         <div><dt>Forensics research</dt><dd>The experimental pipeline includes frequency and temporal features, score calibration, and abstention. Performance on real-world datasets remains under evaluation.</dd></div>
       </dl>
-      <div class="links wrap"><a href="https://srivastavaprisha29-ops.github.io/CyberTwin/#demo">Open security demo <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/CyberTwin/tree/main/research">Forensics research <span aria-hidden="true">↗</span></a></div>
+      <div class="links wrap"><a href="https://srivastavaprisha29-ops.github.io/CyberTwin/#demo">Open security demo <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/CyberTwin/tree/main/research">Forensics research <span aria-hidden="true">↗</span></a><a class="return" href="#work">All projects ↑</a></div>
     </article>
     <article class="project" id="networktrain" aria-labelledby="networktrain-title">
       <header class="project-header wrap">
@@ -144,7 +145,7 @@
         <div><dt>Interactive labs</dt><dd>Build a topology, compare transport protocols, and explore routing, TCP congestion, and network diagnostics.</dd></div>
         <div><dt>Learning model</dt><dd>The scenarios use simplified protocol behavior so learners can step through individual events and inspect their effects.</dd></div>
       </dl>
-      <div class="links wrap"><a href="https://srivastavaprisha29-ops.github.io/NetworkTrain/">Open packet lab <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/NetworkTrain">Source code <span aria-hidden="true">↗</span></a></div>
+      <div class="links wrap"><a href="https://srivastavaprisha29-ops.github.io/NetworkTrain/">Open packet lab <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/NetworkTrain">Source code <span aria-hidden="true">↗</span></a><a class="return" href="#work">All projects ↑</a></div>
     </article>
 
     <article class="project" id="robomaze" aria-labelledby="robomaze-title">
@@ -158,7 +159,20 @@
         <div><dt>Game mechanics</dt><dd>Seeded layouts make each maze reproducible. In Robo Punch, a finger flick sets the robot’s launch direction and speed.</dd></div>
         <div><dt>Controls</dt><dd>The maze also supports keyboard and touch. Webcam frames are processed on the device.</dd></div>
       </dl>
-      <div class="links wrap"><a href="https://srivastavaprisha29-ops.github.io/Robomaze/">Play gesture arcade <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/Robomaze">Source code <span aria-hidden="true">↗</span></a></div>
+      <div class="links wrap"><a href="https://srivastavaprisha29-ops.github.io/Robomaze/">Play gesture arcade <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/Robomaze">Source code <span aria-hidden="true">↗</span></a><a class="return" href="#work">All projects ↑</a></div>
+    </article>
+    <article class="project" id="frenchferal" aria-labelledby="frenchferal-title">
+      <header class="project-header wrap">
+        <p class="label">WEB APPLICATION / LANGUAGE LEARNING</p>
+        <h3 id="frenchferal-title">FrenchFeral</h3>
+        <p class="intro">A French practice app where learners can start a lesson as a guest and keep their progress when they create an account.</p>
+      </header>
+      <dl class="technical wrap">
+        <div><dt>Practice</dt><dd>Move between lessons and grammar explanations, then review completed work on the learner dashboard.</dd></div>
+        <div><dt>Guest progress</dt><dd>The browser stores guest progress locally, so learners can return on the same device without signing in.</dd></div>
+        <div><dt>Account import</dt><dd>After signing in, learners can choose to import their local progress. Cross-device sync still needs end-to-end verification.</dd></div>
+      </dl>
+      <div class="links wrap"><a href="https://srivastavaprisha29-ops.github.io/FrenchFeral/">Open FrenchFeral <span aria-hidden="true">↗</span></a><a href="https://github.com/srivastavaprisha29-ops/FrenchFeral">Source code <span aria-hidden="true">↗</span></a><a class="return" href="#work">All projects ↑</a></div>
     </article>
     </section>
 
