@@ -260,3 +260,33 @@ reducedMotion.addEventListener("change", () => {
   scheduleRender();
 });
 scheduleRender();
+
+
+// Keep the original definition lists readable without JavaScript.
+const phone = matchMedia("(max-width: 45rem)");
+const notes = Array.from(document.querySelectorAll(".technical > div"), (row, index) => {
+  const title = row.querySelector("dt");
+  const body = row.querySelector("dd");
+  const name = title.textContent;
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.textContent = name;
+  body.id = "note-" + index;
+  toggle.setAttribute("aria-controls", body.id);
+  function expand(open) {
+    body.hidden = !open;
+    toggle.setAttribute("aria-expanded", String(open));
+    scheduleRender();
+  }
+  toggle.addEventListener("click", () => expand(body.hidden));
+  return () => {
+    title.textContent = "";
+    title.append(phone.matches ? toggle : name);
+    expand(!phone.matches);
+  };
+});
+function layoutNotes() {
+  notes.forEach(update => update());
+}
+phone.addEventListener("change", layoutNotes);
+layoutNotes();
